@@ -17,3 +17,4 @@ nav_order: 2
 | 2 | &nbsp; &nbsp; Fall 2026 SP Week 02 SSS WSS &nbsp; &nbsp; | <a href='/assets/Fall2026/slides/Fall-2026-SP_Week_02_SSS_WSS_v3.pdf'>link</a> |
 | 3 | &nbsp; &nbsp; Fall 2026 SP Week 03 LTI & Power Spectrum &nbsp; &nbsp; | <a href='/assets/Fall2026/slides/Fall-2026-SP_Week_03_ESP_SLTI_PS_v1.2.pdf'>link</a> |
 | 4 | &nbsp; &nbsp; Fall 2026 SP Week 04 Point Process & Poisson Process &nbsp; &nbsp; | <a href='/assets/Fall2026/slides/Fall-2026-SP_Week_04_PP_PP_v1.41.pdf'>link</a> |
+| 5 | &nbsp; &nbsp; Fall 2026 SP Week 05 Gaussian Process &nbsp; &nbsp; | <a href='/assets/Fall2026/slides/Fall-2026-SP_Week_05_GP_v1.2.pdf'>link</a> |
